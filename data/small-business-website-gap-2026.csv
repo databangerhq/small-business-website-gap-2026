@@ -1,0 +1,147 @@
+section,country,segment,businesses,no_website_pct,no_website_count,email_pct,phone_pct
+country,United States,All businesses,2607102,24.2,630919,29.5,98
+country,United Kingdom,All businesses,980973,23.6,231510,38.9,95.1
+country,Canada,All businesses,618252,27.3,168783,33,96.8
+country,Australia,All businesses,601285,21.4,128675,36.9,90.3
+country,India,All businesses,188686,49.7,93777,23.5,94.5
+us_industry,United States,Plumbers & Drainage Services,63771,40.1,25572,23.4,99.4
+us_industry,United States,Hair & Beauty Salons,53077,38.2,20275,24.8,97.5
+us_industry,United States,Accountants & Tax Professionals,123439,36.3,44808,32,98.5
+us_industry,United States,Electricians & Electrical Contractors,69945,36.2,25320,26.1,99.1
+us_industry,United States,Farms & Agricultural Services,21177,33.9,7179,28.5,93.3
+us_industry,United States,Auto Repair Shops & Mechanics,15734,33.1,5208,20.8,99.7
+us_industry,United States,HVAC & Heating Contractors,95451,33,31499,26.9,99.3
+us_industry,United States,Builders & General Contractors,299182,32.4,96935,28.3,98.9
+us_industry,United States,Commercial & Residential Cleaning Services,29203,28.5,8323,29.8,99.3
+us_industry,United States,Landscapers & Gardeners,22951,28.1,6449,27.5,99.1
+us_industry,United States,Roofing Contractors,76019,26.2,19917,31.2,99
+us_industry,United States,Law Firms & Lawyers,133340,24.7,32935,29.4,99.4
+us_industry,United States,Dentists & Dental Clinics,135160,24.3,32844,30,99.3
+us_industry,United States,Doctors & Medical Clinics,134703,24.3,32733,22,98.8
+us_industry,United States,Software & IT Services Companies,29924,24.2,7242,34.9,97.4
+us_industry,United States,"Bars, Pubs & Nightclubs",42976,22.3,9584,29.6,96
+us_industry,United States,"Cafes, Coffee Shops & Bakeries",33893,21.5,7287,24.6,93.3
+us_industry,United States,Marketing & Advertising Agencies,124253,19.7,24478,39.4,92.8
+us_industry,United States,Real Estate Agencies & Realtors,229568,19.3,44307,30.8,98.9
+us_industry,United States,Retail Shops & Stores,59191,19.3,11424,29.7,98.2
+us_industry,United States,Car Dealers & Used Car Sales,26744,18.6,4974,22.6,98.9
+us_industry,United States,Day Spas & Massage Therapy,18334,17.7,3245,36.3,98.3
+us_industry,United States,Web Design & Creative Agencies,38057,16.8,6394,40.9,91.5
+us_industry,United States,Architects & Interior Designers,4764,16.5,786,40.7,94.8
+us_industry,United States,Restaurants,170014,16.4,27882,25.9,98.5
+us_industry,United States,Chiropractors & Physiotherapists,16635,15.8,2628,25.9,99.7
+us_industry,United States,Insurance Agencies & Brokers,39034,14.9,5816,43.1,99.5
+us_industry,United States,"Caterers, Event & Wedding Planners",24798,14.3,3546,29.1,97.5
+us_industry,United States,Gyms & Fitness Studios,61809,14.1,8715,38.7,94.3
+us_industry,United States,"Hotels, Motels & Lodging",58375,11.7,6830,18.5,98.2
+us_industry,United States,Financial Advisors & Planners,6666,10.2,680,37.5,99.1
+us_industry,United States,Veterinarians & Animal Hospitals,5973,7.5,448,47.4,99.7
+us_industry,United States,Car Rental & Taxi Services,9523,6.9,657,35.5,94.6
+us_industry,United States,Med Spas & Aesthetic Clinics,4272,5.1,218,48,99
+us_state,United States,Mississippi,18465,38,7013,21.1,
+us_state,United States,West Virginia,8712,34.7,3022,21.1,
+us_state,United States,Louisiana,29436,33.5,9874,22.9,
+us_state,United States,Arkansas,21287,33.5,7127,22.2,
+us_state,United States,Alabama,31462,31.6,9951,23.3,
+us_state,United States,Kentucky,24335,31.5,7664,23.2,
+us_state,United States,New Mexico,11352,30.9,3510,26,
+us_state,United States,Oklahoma,24831,30.3,7517,23.7,
+us_state,United States,Hawaii,8335,28.7,2391,29.4,
+us_state,United States,Wyoming,4828,28.1,1357,27.9,
+us_state,United States,Kansas,12863,27.3,3512,23.8,
+us_state,United States,New Jersey,67046,27.2,18215,28.1,
+us_state,United States,Iowa,16950,27.1,4596,26.5,
+us_state,United States,Pennsylvania,67194,26,17491,26.3,
+us_state,United States,Nebraska,9431,26,2454,28.3,
+us_state,United States,Missouri,36426,25.7,9376,26.3,
+us_state,United States,California,182356,25.6,46674,30.1,
+us_state,United States,Ohio,67805,25.6,17354,26.8,
+us_state,United States,Connecticut,26924,25.6,6887,30.4,
+us_state,United States,Georgia,62300,25.4,15832,27.9,
+us_state,United States,Tennessee,37726,25.4,9584,28,
+us_state,United States,Indiana,29007,25.3,7334,25.2,
+us_state,United States,New York,83781,25.1,21062,29.4,
+us_state,United States,Illinois,73609,24.8,18220,27.6,
+us_state,United States,Maine,6246,24.7,1545,30.9,
+us_state,United States,South Carolina,32081,24.6,7899,28.3,
+us_state,United States,Montana,9180,24,2204,31.8,
+us_state,United States,North Carolina,59194,23.9,14169,29,
+us_state,United States,Texas,131464,23.7,31155,29.2,
+us_state,United States,Idaho,15048,23.6,3550,32.2,
+us_state,United States,Michigan,55555,23.5,13033,28.3,
+us_state,United States,Massachusetts,33022,22.5,7440,32.7,
+us_state,United States,Wisconsin,41375,22.4,9251,29.4,
+us_state,United States,Maryland,38888,22.1,8576,30.8,
+us_state,United States,Oregon,29491,22,6496,32.2,
+us_state,United States,New Hampshire,5719,21.9,1250,32.8,
+us_state,United States,Virginia,48303,20.8,10041,30.9,
+us_state,United States,Minnesota,29899,20.7,6180,30.5,
+us_state,United States,Florida,136278,19.9,27142,32.2,
+us_state,United States,Utah,23753,19.9,4722,32.5,
+us_state,United States,Washington,50582,19.7,9942,33.8,
+us_state,United States,Nevada,11804,19.7,2327,31.9,
+us_state,United States,Arizona,34005,19.6,6661,31.6,
+us_state,United States,Colorado,41368,19.3,8000,34.3,
+industry_by_country,United States,Builders & General Contractors,299182,32.4,96935,28.3,98.9
+industry_by_country,Canada,Builders & General Contractors,45992,27.6,12694,11.9,98.3
+industry_by_country,United Kingdom,Builders & General Contractors,80143,27.5,22039,39.9,97.5
+industry_by_country,Australia,Builders & General Contractors,68850,26.2,18039,34.8,91.9
+industry_by_country,India,Builders & General Contractors,1378,45.6,628,23.6,93
+industry_by_country,United States,Real Estate Agencies & Realtors,229568,19.3,44307,30.8,98.9
+industry_by_country,Canada,Real Estate Agencies & Realtors,40242,15.8,6358,47.4,98.6
+industry_by_country,United Kingdom,Real Estate Agencies & Realtors,42652,16.4,6995,48.8,96.9
+industry_by_country,Australia,Real Estate Agencies & Realtors,28657,13.4,3840,45.3,94.9
+industry_by_country,United States,Retail Shops & Stores,59191,19.3,11424,29.7,98.2
+industry_by_country,Canada,Retail Shops & Stores,61556,62.6,38534,8.6,98
+industry_by_country,United Kingdom,Retail Shops & Stores,71912,24.7,17762,28.1,93.5
+industry_by_country,Australia,Retail Shops & Stores,72481,22.4,16236,29.6,89.6
+industry_by_country,United States,Restaurants,170014,16.4,27882,25.9,98.5
+industry_by_country,Canada,Restaurants,31835,16.8,5348,32.9,97.8
+industry_by_country,United Kingdom,Restaurants,26733,15.5,4144,35.9,96.8
+industry_by_country,Australia,Restaurants,35128,21,7377,33.1,94.6
+industry_by_country,United States,Doctors & Medical Clinics,134703,24.3,32733,22,98.8
+industry_by_country,Canada,Doctors & Medical Clinics,23325,42.4,9890,21.9,98.2
+industry_by_country,United Kingdom,Doctors & Medical Clinics,44791,17.4,7794,37.4,95.1
+industry_by_country,Australia,Doctors & Medical Clinics,23453,25.6,6004,39.6,93.3
+industry_by_country,India,Doctors & Medical Clinics,5819,73.4,4271,12.4,97.5
+industry_by_country,United States,Dentists & Dental Clinics,135160,24.3,32844,30,99.3
+industry_by_country,Canada,Dentists & Dental Clinics,15965,17,2714,47.1,99.4
+industry_by_country,United Kingdom,Dentists & Dental Clinics,18176,16.5,2999,46.2,98.2
+industry_by_country,Australia,Dentists & Dental Clinics,12660,15.5,1962,50.6,95.2
+industry_by_country,India,Dentists & Dental Clinics,44511,66.4,29555,15.1,97.8
+industry_by_country,United States,Law Firms & Lawyers,133340,24.7,32935,29.4,99.4
+industry_by_country,Canada,Law Firms & Lawyers,15045,18.3,2753,50.1,98.7
+industry_by_country,United Kingdom,Law Firms & Lawyers,23703,14.5,3437,52.1,97.5
+industry_by_country,Australia,Law Firms & Lawyers,20408,12.6,2571,54.7,93.3
+industry_by_country,United States,Accountants & Tax Professionals,123439,36.3,44808,32,98.5
+industry_by_country,Canada,Accountants & Tax Professionals,17629,33.1,5835,36.1,97.5
+industry_by_country,United Kingdom,Accountants & Tax Professionals,26065,26.6,6933,40.6,97.1
+industry_by_country,Australia,Accountants & Tax Professionals,1543,13.4,207,47.9,94.3
+industry_by_country,United States,Electricians & Electrical Contractors,69945,36.2,25320,26.1,99.1
+industry_by_country,Canada,Electricians & Electrical Contractors,17438,31.7,5528,30.6,98.3
+industry_by_country,United Kingdom,Electricians & Electrical Contractors,31519,33.3,10496,35.6,98.1
+industry_by_country,Australia,Electricians & Electrical Contractors,24852,27,6710,34.9,92.4
+industry_by_country,United States,Auto Repair Shops & Mechanics,15734,33.1,5208,20.8,99.7
+industry_by_country,Canada,Auto Repair Shops & Mechanics,27065,40,10826,24.8,99.3
+industry_by_country,United Kingdom,Auto Repair Shops & Mechanics,67982,33.7,22910,30.2,97.9
+industry_by_country,Australia,Auto Repair Shops & Mechanics,30012,35.1,10534,22.4,96.3
+industry_by_country,United States,Hair & Beauty Salons,53077,38.2,20275,24.8,97.5
+industry_by_country,Canada,Hair & Beauty Salons,26388,38.5,10159,27.7,95.9
+industry_by_country,United Kingdom,Hair & Beauty Salons,31115,38.6,12010,22.5,95
+industry_by_country,Australia,Hair & Beauty Salons,24522,30.6,7504,26.6,93.4
+industry_by_country,United States,Roofing Contractors,76019,26.2,19917,31.2,99
+industry_by_country,Canada,Roofing Contractors,25141,29,7291,6,98.7
+industry_by_country,United Kingdom,Roofing Contractors,23568,27.9,6575,39.4,97.6
+industry_by_country,Australia,Roofing Contractors,8470,23.8,2016,39.6,92.9
+industry_by_country,United States,Plumbers & Drainage Services,63771,40.1,25572,23.4,99.4
+industry_by_country,Canada,Plumbers & Drainage Services,11610,30.7,3564,30.2,98.8
+industry_by_country,United Kingdom,Plumbers & Drainage Services,32753,35.4,11595,32.9,98.7
+industry_by_country,Australia,Plumbers & Drainage Services,15620,24.2,3780,35.4,93.2
+industry_by_country,United States,HVAC & Heating Contractors,95451,33,31499,26.9,99.3
+industry_by_country,Canada,HVAC & Heating Contractors,10485,20,2097,49,98.9
+industry_by_country,United Kingdom,HVAC & Heating Contractors,10722,24,2573,39.1,97.6
+industry_by_country,Australia,HVAC & Heating Contractors,4609,18.4,848,39.6,89.2
+industry_by_country,Canada,Gyms & Fitness Studios,10325,13.9,1435,50.4,90.5
+industry_by_country,United Kingdom,Gyms & Fitness Studios,14848,15.4,2287,45.8,84.1
+industry_by_country,Australia,Gyms & Fitness Studios,20427,16.5,3370,39.2,86.5
+industry_by_country,United States,Gyms & Fitness Studios,61809,14.1,8715,38.7,94.3
