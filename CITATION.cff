@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Small Business Website Gap Report 2026"
+type: dataset
+authors:
+  - name: "DataBanger"
+    website: "https://databanger.com"
+date-released: 2026-12-26
+license: CC-BY-4.0
+url: "https://databanger.com/research/us-small-business-digital-presence-index-2026"
+keywords:
+  - small business
+  - websites
+  - digital presence
+  - google maps
