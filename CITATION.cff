@@ -7,6 +7,11 @@ authors:
     website: "https://databanger.com"
 date-released: 2026-12-26
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25673055"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25673055"
+    description: "Zenodo archive"
 url: "https://databanger.com/research/us-small-business-digital-presence-index-2026"
 keywords:
   - small business

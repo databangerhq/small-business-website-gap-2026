@@ -1,5 +1,7 @@
 # Small Business Website Gap 2026 (5 countries)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25673055.svg)](https://doi.org/10.5281/zenodo.25673055)
+
 How many small businesses still have no website? This repository holds the aggregate data behind the
 [DataBanger Small Business Website Gap Report 2026](https://databanger.com/research/us-small-business-digital-presence-index-2026):
 the share of businesses without a website, by country, industry and US state.
@@ -41,11 +43,12 @@ the share of businesses without a website, by country, industry and US state.
 
 Also on Kaggle: [dataset](https://www.kaggle.com/datasets/murshedahamed/small-business-website-gap-2026-5-countries)
 and [starter notebook](https://www.kaggle.com/code/murshedahamed/small-business-website-gap-2026-starter-analysis).
+Archived on Zenodo with a DOI: [10.5281/zenodo.25673055](https://doi.org/10.5281/zenodo.25673055).
 
 ## Licence and citation
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit:
 
-> DataBanger, *Small Business Website Gap Report 2026*, https://databanger.com/research/us-small-business-digital-presence-index-2026
+> DataBanger, *Small Business Website Gap Report 2026*, https://doi.org/10.5281/zenodo.25673055
 
 See `CITATION.cff` for a machine-readable citation.
